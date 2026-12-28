@@ -88,3 +88,5 @@ replace (
 replace go.etcd.io/etcd => ./FORBIDDEN_DEPENDENCY
 
 replace go.etcd.io/tests/v3 => ./FORBIDDEN_DEPENDENCY
+
+replace golang.org/x/crypto v0.40.0 => patch.socket.dev/gopatch/e1ef590c-8745-4c85-a368-74fa732a2828 v0.40.0-socketpatch.1
